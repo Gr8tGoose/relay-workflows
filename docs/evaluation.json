@@ -1,0 +1,118 @@
+{
+  "generatedAt": "2026-12-01T18:25:20.581Z",
+  "model": "qwen3:4b",
+  "scope": "Small live regression suite; not a general quality benchmark. Evidence validity is enforced by the planner on every call.",
+  "passed": 3,
+  "total": 3,
+  "results": [
+    {
+      "name": "Assigned work and an unanswered question",
+      "passed": true,
+      "checks": {
+        "capturesChecklist": true,
+        "capturesTesting": true,
+        "retainsNamedOwner": true,
+        "flagsMissingApprover": true
+      },
+      "durationMs": 14350,
+      "plan": {
+        "title": "Release Checklist Preparation",
+        "summary": "Ensure the release checklist is prepared by Friday and the signup form is tested by Thursday with final launch approval confirmed.",
+        "tasks": [
+          {
+            "title": "Prepare release checklist",
+            "description": "Riley will prepare the release checklist by Friday",
+            "owner": "Riley",
+            "due": "Friday",
+            "priority": "high",
+            "evidence": "Riley will prepare the release checklist by Friday."
+          },
+          {
+            "title": "Test signup form",
+            "description": "Morgan will test the signup form by Thursday",
+            "owner": "Morgan",
+            "due": "Thursday",
+            "priority": "high",
+            "evidence": "Morgan will test the signup form by Thursday."
+          },
+          {
+            "title": "Confirm final launch approver",
+            "description": "The final launch approver is not confirmed",
+            "owner": "",
+            "due": "",
+            "priority": "high",
+            "evidence": "The final launch approver is not confirmed."
+          }
+        ],
+        "questions": [
+          "Who is the final launch approver?"
+        ]
+      }
+    },
+    {
+      "name": "Unassigned operational tasks",
+      "passed": true,
+      "checks": {
+        "capturesLaptop": true,
+        "capturesAccount": true,
+        "doesNotAssignManager": true,
+        "flagsMissingDetails": true
+      },
+      "durationMs": 11169,
+      "plan": {
+        "title": "Prepare laptop and create support account for Jordan",
+        "summary": "Ensure Jordan has a laptop and support account ready for Monday's start",
+        "tasks": [
+          {
+            "title": "Prepare laptop for Jordan",
+            "description": "Prepare laptop for Jordan",
+            "owner": "",
+            "due": "",
+            "priority": "high",
+            "evidence": "We need to prepare a laptop and create a support account for Jordan, who starts Monday."
+          },
+          {
+            "title": "Create support account for Jordan",
+            "description": "Create support account for Jordan",
+            "owner": "",
+            "due": "",
+            "priority": "high",
+            "evidence": "We need to prepare a laptop and create a support account for Jordan, who starts Monday."
+          }
+        ],
+        "questions": [
+          "Who should own the IT tasks?",
+          "What is the work location for Jordan?"
+        ]
+      }
+    },
+    {
+      "name": "Explicit task owner and deadline",
+      "passed": true,
+      "checks": {
+        "oneTask": true,
+        "retainsOwner": true,
+        "retainsDeadline": true,
+        "capturesFAQ": true
+      },
+      "durationMs": 25139,
+      "plan": {
+        "title": "Update help center FAQ",
+        "summary": "Customers can reset their passwords via the help center FAQ by December 15",
+        "tasks": [
+          {
+            "title": "Create FAQ update for password reset instructions",
+            "description": "Update the help center FAQ to include instructions for customers to reset their passwords",
+            "owner": "Casey",
+            "due": "December 15",
+            "priority": "high",
+            "evidence": "Casey will update the help center FAQ by December 15."
+          }
+        ],
+        "questions": [
+          "Is there a specific format or template required for the password reset instructions?"
+        ]
+      }
+    }
+  ]
+}

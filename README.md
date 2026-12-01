@@ -83,7 +83,7 @@ npm run eval           # Small live model regression suite; requires Ollama
 
 CI runs deterministic backend tests and the production build. The browser suite runs its own server and database on port 4318. It does not require GitHub credentials or create external issues. GitHub behavior in automated tests uses controlled responses; an authenticated end-to-end GitHub export requires a real account.
 
-See [live evaluation results](docs/evaluation.json) for the model, timestamps, checks, and actual outputs. This is a small regression suite, not a general accuracy benchmark.
+See the [verification record](docs/verification.md) and [live evaluation results](docs/evaluation.json) for the model, timestamps, checks, and actual outputs. This is a small regression suite, not a general accuracy benchmark.
 
 ## Design decisions worth discussing
 
@@ -99,4 +99,4 @@ This release is a **single-user local application**, not a hosted multi-tenant s
 
 GitHub exports share approved task text and supporting excerpts with the selected repository. Planning does not send source text to GitHub. Activity is an application history, not a tamper-evident compliance audit. The model can still miss actions, misinterpret responsibility, or ask unnecessary questions; inspect each draft before approving it.
 
-Future work: richer evaluation cases, better clarification conversations, GitHub App authentication, background jobs, accessible modal focus management, and issue-status synchronization.
+Future work: richer evaluation cases, better clarification conversations, GitHub App authentication, background jobs, and issue-status synchronization.
